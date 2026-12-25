@@ -1,0 +1,11 @@
+{
+  "format": "advancefx-preset",
+  "version": 1,
+  "name": "Chrome Cinematic Title",
+  "text": "ADVANCE FX",
+  "material": "CHROME",
+  "scale": 1.15,
+  "glow": true,
+  "blur": false,
+  "vignette": true
+}
