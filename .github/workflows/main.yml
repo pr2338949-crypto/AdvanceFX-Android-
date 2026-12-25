@@ -35,12 +35,3 @@ jobs:
         with:
           name: AdvanceFX-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-
-2. Commit changes dabao
-github-github.en.aptoide.com
-- Upar green Commit changes... button dabao.
-- Phir confirm kar do.
-3. Mujhe screenshot bhejo
-Commit hone ke baad Actions tab kholo aur screenshot bhejo.
-
-Phir hum APK build karenge! 🚀
