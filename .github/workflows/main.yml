@@ -1,0 +1,46 @@
+name: Build Advance FX APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android SDK
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Build APK
+        uses: gradle/gradle-build-action@v3
+        with:
+          gradle-version: '8.9'
+          arguments: :app:assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: AdvanceFX-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+
+2. Commit changes dabao
+github-github.en.aptoide.com
+- Upar green Commit changes... button dabao.
+- Phir confirm kar do.
+3. Mujhe screenshot bhejo
+Commit hone ke baad Actions tab kholo aur screenshot bhejo.
+
+Phir hum APK build karenge! 🚀
